@@ -48,25 +48,30 @@ PY
   return "$result"
 }
 toolchain() {
-  xcodebuild -version
+  local xcode_ver java_ver
+  xcode_ver="$(xcodebuild -version)"
+  printf '%s\n' "$xcode_ver"
   xcrun --sdk iphoneos --show-sdk-version
-  java -version
+  java_ver="$(java -version 2>&1)"
+  printf '%s\n' "$java_ver"
   ./gradlew --version
   git rev-parse HEAD
   uname -m
-  xcodebuild -version | grep -Eq '^Xcode 26\.4([.]|$)'
-  java -version 2>&1 | grep -Eq 'version "21[.]'
+  grep -Eq '^Xcode 26\.4([.]|$)' <<< "$xcode_ver"
+  grep -Eq 'version "21[.]' <<< "$java_ver"
   [[ "$(uname -m)" == arm64 ]]
   echo 'Kotlin/Compose compiler 2.4.20; CMP 1.11.0; Material3 1.9.0; Gradle 9.5.0; AGP 9.3.1'
 }
 framework_check() {
   local framework="$ROOT/shared/build/bin/iosArm64/releaseFramework/LVShared.framework"
+  local file_desc
   test -s "$framework/LVShared"
   test -s "$framework/Headers/LVShared.h"
   test -s "$framework/Modules/module.modulemap"
   grep -q 'makeRootHost' "$framework/Headers/LVShared.h"
   grep -q 'setForegroundActive' "$framework/Headers/LVShared.h"
-  file "$framework/LVShared" | grep -q 'ar archive'
+  file_desc="$(file "$framework/LVShared")"
+  grep -q 'ar archive' <<< "$file_desc"
 }
 package_ipa() {
   local app="$ROOT/build/DerivedData/Build/Products/Release-iphoneos/LVPilot.app"
