@@ -1,0 +1,72 @@
+> Task :androidPreview:preBuild UP-TO-DATE
+> Task :shared:androidPreBuild UP-TO-DATE
+> Task :androidPreview:preDebugBuild UP-TO-DATE
+> Task :shared:preAndroidMainBuild UP-TO-DATE
+> Task :androidPreview:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :shared:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :androidPreview:generateDebugBuildConfig FROM-CACHE
+> Task :androidPreview:generateDebugResources UP-TO-DATE
+> Task :androidPreview:packageDebugResources UP-TO-DATE
+> Task :androidPreview:processDebugNavigationResources UP-TO-DATE
+> Task :shared:kmpPartiallyResolvedDependenciesChecker
+> Task :shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :shared:convertXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :shared:copyNonXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :shared:prepareComposeResourcesTaskForAndroidMain NO-SOURCE
+> Task :shared:generateResourceAccessorsForAndroidMain SKIPPED
+> Task :shared:convertXmlValueResourcesForCommonMain NO-SOURCE
+> Task :androidPreview:parseDebugLocalResources UP-TO-DATE
+> Task :shared:copyNonXmlValueResourcesForCommonMain NO-SOURCE
+> Task :shared:prepareComposeResourcesTaskForCommonMain NO-SOURCE
+> Task :shared:generateResourceAccessorsForCommonMain SKIPPED
+> Task :shared:generateActualResourceCollectorsForAndroidMain SKIPPED
+> Task :androidPreview:generateDebugRFile UP-TO-DATE
+> Task :shared:generateComposeResClass SKIPPED
+> Task :shared:generateExpectResourceCollectorsForCommonMain SKIPPED
+> Task :androidPreview:javaPreCompileDebug UP-TO-DATE
+> Task :androidPreview:generateDebugAssets UP-TO-DATE
+> Task :androidPreview:mergeDebugAssets UP-TO-DATE
+> Task :androidPreview:compressDebugAssets UP-TO-DATE
+> Task :androidPreview:generateDebugGlobalSynthetics UP-TO-DATE
+> Task :androidPreview:checkDebugDuplicateClasses UP-TO-DATE
+> Task :androidPreview:desugarDebugFileDependencies UP-TO-DATE
+> Task :androidPreview:mergeExtDexDebug UP-TO-DATE
+> Task :androidPreview:mapDebugSourceSetPaths UP-TO-DATE
+> Task :androidPreview:compileDebugNavigationResources UP-TO-DATE
+> Task :androidPreview:mergeDebugResources UP-TO-DATE
+> Task :androidPreview:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :androidPreview:extractDeepLinksDebug UP-TO-DATE
+> Task :androidPreview:mergeDebugJniLibFolders UP-TO-DATE
+> Task :androidPreview:validateSigningDebug UP-TO-DATE
+> Task :androidPreview:writeDebugAppMetadata UP-TO-DATE
+> Task :androidPreview:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :shared:compileAndroidMain UP-TO-DATE
+> Task :shared:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :shared:processAndroidMainJavaRes UP-TO-DATE
+> Task :shared:bundleLibRuntimeToDirAndroidMain UP-TO-DATE
+> Task :shared:writeAndroidMainAarMetadata UP-TO-DATE
+> Task :shared:processAndroidMainManifest UP-TO-DATE
+> Task :shared:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :shared:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :shared:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :androidPreview:compileDebugKotlin FROM-CACHE
+> Task :androidPreview:compileDebugJavaWithJavac
+> Task :androidPreview:processDebugJavaRes UP-TO-DATE
+> Task :androidPreview:mergeDebugJavaResource UP-TO-DATE
+> Task :androidPreview:mergeLibDexDebug UP-TO-DATE
+> Task :androidPreview:checkDebugAarMetadata UP-TO-DATE
+> Task :androidPreview:processDebugMainManifest UP-TO-DATE
+> Task :androidPreview:processDebugManifest UP-TO-DATE
+> Task :androidPreview:processDebugManifestForPackage UP-TO-DATE
+> Task :androidPreview:processDebugResources UP-TO-DATE
+> Task :androidPreview:dexBuilderDebug FROM-CACHE
+> Task :androidPreview:mergeProjectDexDebug FROM-CACHE
+> Task :androidPreview:mergeDebugNativeLibs UP-TO-DATE
+> Task :androidPreview:stripDebugDebugSymbols UP-TO-DATE
+> Task :androidPreview:packageDebug
+> Task :androidPreview:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :androidPreview:assembleDebug
+
+BUILD SUCCESSFUL in 2s
+48 actionable tasks: 3 executed, 4 from cache, 41 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html

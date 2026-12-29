@@ -1,0 +1,130 @@
+[
+  {
+    "property": "theme",
+    "key": "theme_2",
+    "default": -1,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "lightPalette",
+    "key": "color_palette",
+    "default": 22,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "darkPalette",
+    "key": "dark_color_palette",
+    "default": 21,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "defaultBackground",
+    "key": "default_background_color",
+    "default": false,
+    "type": "Boolean",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "colorfulDark",
+    "key": "colorful_dark_theme",
+    "default": true,
+    "type": "Boolean",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "blackDark",
+    "key": "black_dark_theme",
+    "default": false,
+    "type": "Boolean",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "gridCards",
+    "key": "grid_cards",
+    "default": false,
+    "type": "Boolean",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "launchPage",
+    "key": "launch_page_2",
+    "default": 0,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "listMode",
+    "key": "list_mode_2",
+    "default": 1,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "gridCellSize",
+    "key": "grid_cell_size",
+    "default": 100,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "enableSecure",
+    "key": "enable_secure",
+    "default": false,
+    "type": "Boolean",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "browseContentMode",
+    "key": "browse_content_mode",
+    "default": 5,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "persistMainNav",
+    "key": "persist_main_nav",
+    "default": false,
+    "type": "Boolean",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "readerPosition",
+    "key": "reader_auto_turn_position",
+    "default": 0,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "readerImageMode",
+    "key": "image_auto_turn_mode",
+    "default": 0,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  },
+  {
+    "property": "readerEbookMode",
+    "key": "ebook_auto_turn_mode",
+    "default": 0,
+    "type": "Int",
+    "source": "Settings.kt",
+    "scope": "Stage 0 independent host sandbox"
+  }
+]

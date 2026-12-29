@@ -1,0 +1,14 @@
+[
+  {
+    "profile": "ios",
+    "path": "E:\\GPT\\LocalViewer-cmp-pilot\\build\\windows-artifacts\\LocalViewer-cmp-stage0-profile-ios.apk",
+    "bytes": 29706863,
+    "sha256": "9e14185284c9ba2484a9757a9a08d0664cae78436d9d7cbd4c3f7fc4c7ffc4b8"
+  },
+  {
+    "profile": "android",
+    "path": "E:\\GPT\\LocalViewer-cmp-pilot\\build\\windows-artifacts\\LocalViewer-cmp-stage0-profile-android.apk",
+    "bytes": 29706863,
+    "sha256": "aa7a74072a32a7a8d0115376ae82b0b5119c35065c3be630dfb42196e9355f8a"
+  }
+]

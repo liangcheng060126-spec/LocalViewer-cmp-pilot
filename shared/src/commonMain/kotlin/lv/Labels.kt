@@ -1,0 +1,31 @@
+package lv
+
+/** Extracted original zh-rCN strings with base fallback. */
+object Labels {
+    const val library = "图库"
+    const val browse = "浏览"
+    const val history = "历史"
+    const val settings = "设置"
+    const val settings_general = "通用"
+    const val browse_manage_sources_short = "源"
+    const val settings_privacy = "隐私"
+    const val settings_download = "下载"
+    const val settings_advanced = "高级"
+    const val settings_about = "关于"
+    const val theme_selector = "主题选择器"
+    const val colorful_dark_theme = "多彩主题"
+    const val grid_cards = "网格卡片"
+    const val color_theme = "主题"
+    const val color_theme_dark = "主题（深色）"
+    const val dark_theme = "深色主题"
+    const val nav_zone_prev = "上页"
+    const val nav_zone_next = "下页"
+    const val reader_auto_turn_scroll = "滚动模式"
+    const val reader_auto_turn_page = "翻页模式"
+    const val reader_auto_turn_expand = "展开调速面板"
+    const val reader_auto_turn_line = "按行滚动"
+    const val reader_auto_turn_page_scroll = "按页滚动"
+    const val library_empty = "未找到媒体"
+    const val default_background_color = "默认背景颜色"
+    const val black_dark_theme = "纯黑深色主题"
+}

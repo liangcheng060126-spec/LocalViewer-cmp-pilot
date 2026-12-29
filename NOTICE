@@ -1,0 +1,13 @@
+LocalViewer CMP pilot, Stage 0 (2026).
+Derived from authorized local LocalViewer / EhViewer source, GPL-3.0; see LICENSE.
+EhViewer Copyright 2014-2016 Hippo Seven and subsequent LocalViewer contributors.
+The numbered palette data, role mapping, theme behavior, navigation structure,
+selected Chinese labels, setting defaults and reader turn algorithm derive from
+the Android baseline. The 1024 RGB icon derives from the iOS baseline.
+See UPSTREAM.md and docs/upstream-manifest.json for exact paths and SHA-256.
+
+Only eight AndroidX Material navigation vectors are included (Apache-2.0),
+Copyright The Android Open Source Project. Full license: licenses/Apache-2.0.txt.
+Gradle Wrapper is Apache-2.0, Copyright the Gradle authors.
+XcodeGen is downloaded only in the macOS build, MIT, Copyright Yonas Kolb.
+No media, user files, credentials, networking, VLC or SMB binaries are copied.

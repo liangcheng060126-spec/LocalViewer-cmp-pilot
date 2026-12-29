@@ -1,0 +1,13 @@
+/.gradle/
+/.kotlin/
+**/build/
+/local.properties
+/.idea/
+*.iml
+/.tools/
+iosApp/*.xcodeproj/
+iosApp/*.xcworkspace/
+.DS_Store
+__pycache__/
+*.pyc
+/*.log

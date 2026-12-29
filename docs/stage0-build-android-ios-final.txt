@@ -1,0 +1,97 @@
+> Task :androidPreview:preBuild UP-TO-DATE
+> Task :androidPreview:preDebugBuild UP-TO-DATE
+> Task :androidPreview:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :androidPreview:generateDebugBuildConfig UP-TO-DATE
+> Task :androidPreview:generateDebugResources UP-TO-DATE
+> Task :androidPreview:packageDebugResources UP-TO-DATE
+> Task :androidPreview:javaPreCompileDebug UP-TO-DATE
+> Task :androidPreview:generateDebugAssets UP-TO-DATE
+> Task :androidPreview:mergeDebugAssets UP-TO-DATE
+> Task :androidPreview:compressDebugAssets UP-TO-DATE
+> Task :androidPreview:generateDebugGlobalSynthetics UP-TO-DATE
+> Task :shared:kmpPartiallyResolvedDependenciesChecker
+> Task :shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :shared:generateComposeResClass SKIPPED
+> Task :shared:generateExpectResourceCollectorsForCommonMain SKIPPED
+> Task :shared:convertXmlValueResourcesForCommonMain NO-SOURCE
+> Task :androidPreview:checkDebugDuplicateClasses UP-TO-DATE
+> Task :shared:copyNonXmlValueResourcesForCommonMain NO-SOURCE
+> Task :androidPreview:desugarDebugFileDependencies UP-TO-DATE
+> Task :shared:prepareComposeResourcesTaskForCommonMain NO-SOURCE
+> Task :shared:generateResourceAccessorsForCommonMain SKIPPED
+> Task :androidPreview:mergeExtDexDebug UP-TO-DATE
+> Task :androidPreview:mapDebugSourceSetPaths UP-TO-DATE
+> Task :androidPreview:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :androidPreview:extractDeepLinksDebug UP-TO-DATE
+> Task :androidPreview:mergeDebugJniLibFolders UP-TO-DATE
+> Task :androidPreview:validateSigningDebug UP-TO-DATE
+> Task :androidPreview:writeDebugAppMetadata UP-TO-DATE
+> Task :androidPreview:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :shared:transformCommonMainDependenciesMetadata UP-TO-DATE
+> Task :shared:convertXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :shared:copyNonXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :shared:prepareComposeResourcesTaskForAndroidMain NO-SOURCE
+> Task :shared:generateResourceAccessorsForAndroidMain SKIPPED
+> Task :shared:generateActualResourceCollectorsForAndroidMain SKIPPED
+> Task :shared:androidPreBuild UP-TO-DATE
+> Task :shared:preAndroidMainBuild UP-TO-DATE
+> Task :shared:androidJar UP-TO-DATE
+> Task :shared:convertXmlValueResourcesForAndroidHostTest NO-SOURCE
+> Task :shared:copyNonXmlValueResourcesForAndroidHostTest NO-SOURCE
+> Task :shared:prepareComposeResourcesTaskForAndroidHostTest NO-SOURCE
+> Task :shared:generateResourceAccessorsForAndroidHostTest SKIPPED
+> Task :shared:convertXmlValueResourcesForCommonTest NO-SOURCE
+> Task :shared:copyNonXmlValueResourcesForCommonTest NO-SOURCE
+> Task :shared:prepareComposeResourcesTaskForCommonTest NO-SOURCE
+> Task :shared:generateResourceAccessorsForCommonTest SKIPPED
+> Task :shared:preAndroidHostTestBuild UP-TO-DATE
+> Task :shared:processAndroidHostTestJavaRes NO-SOURCE
+> Task :shared:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :shared:writeAndroidMainAarMetadata UP-TO-DATE
+> Task :shared:processAndroidMainManifest UP-TO-DATE
+> Task :shared:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :androidPreview:processDebugNavigationResources UP-TO-DATE
+> Task :shared:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :shared:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :androidPreview:parseDebugLocalResources UP-TO-DATE
+> Task :androidPreview:generateDebugRFile UP-TO-DATE
+> Task :androidPreview:checkDebugAarMetadata UP-TO-DATE
+> Task :androidPreview:compileDebugNavigationResources UP-TO-DATE
+> Task :androidPreview:mergeDebugResources UP-TO-DATE
+> Task :androidPreview:processDebugMainManifest UP-TO-DATE
+> Task :androidPreview:processDebugManifest UP-TO-DATE
+> Task :androidPreview:processDebugManifestForPackage UP-TO-DATE
+> Task :androidPreview:processDebugResources UP-TO-DATE
+> Task :androidPreview:mergeDebugNativeLibs UP-TO-DATE
+> Task :androidPreview:stripDebugDebugSymbols UP-TO-DATE
+
+> Task :shared:compileCommonMainKotlinMetadata
+w: file:///E:/GPT/LocalViewer-cmp-pilot/shared/src/commonMain/kotlin/lv/App.kt:27:5 'expect fun BackHandler(enabled: Boolean = ..., onBack: () -> Unit): Unit' is deprecated. Use NavigationEventHandler instead.
+w: file:///E:/GPT/LocalViewer-cmp-pilot/shared/src/commonMain/kotlin/lv/theme/EhTheme.kt:3:36 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+
+> Task :shared:compileAndroidMain
+w: file:///E:/GPT/LocalViewer-cmp-pilot/shared/src/commonMain/kotlin/lv/App.kt:27:5 'fun BackHandler(enabled: Boolean = ..., onBack: () -> Unit): Unit' is deprecated. Use NavigationEventHandler instead.
+w: file:///E:/GPT/LocalViewer-cmp-pilot/shared/src/commonMain/kotlin/lv/theme/EhTheme.kt:3:36 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+
+> Task :shared:processAndroidMainJavaRes UP-TO-DATE
+> Task :shared:bundleLibRuntimeToDirAndroidMain
+> Task :shared:bundleAndroidMainClassesToRuntimeJar
+> Task :shared:bundleAndroidMainClassesToCompileJar
+> Task :androidPreview:compileDebugKotlin UP-TO-DATE
+> Task :androidPreview:compileDebugJavaWithJavac UP-TO-DATE
+> Task :androidPreview:processDebugJavaRes UP-TO-DATE
+> Task :androidPreview:mergeDebugJavaResource UP-TO-DATE
+> Task :androidPreview:dexBuilderDebug UP-TO-DATE
+> Task :androidPreview:mergeProjectDexDebug UP-TO-DATE
+> Task :androidPreview:mergeLibDexDebug
+> Task :androidPreview:packageDebug
+> Task :androidPreview:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :androidPreview:assembleDebug
+> Task :shared:compileAndroidHostTest
+> Task :shared:testAndroidHostTest
+
+[Incubating] Problems report is available at: file:///E:/GPT/LocalViewer-cmp-pilot/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 7s
+54 actionable tasks: 10 executed, 44 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html

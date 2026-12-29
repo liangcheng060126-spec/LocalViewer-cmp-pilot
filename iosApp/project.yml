@@ -1,0 +1,58 @@
+name: LVPilot
+# scripts/install-xcodegen.sh verifies this exact official release asset.
+# XcodeGen 2.44.1, xcodegen.zip SHA-256:
+# a2e905fb68446e9bb4008cdfe2e13e3f176d0cbcca828b71770f8e53fca91b73
+options:
+  minimumXcodeGenVersion: 2.44.1
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    SUPPORTS_MACCATALYST: NO
+    GENERATE_INFOPLIST_FILE: NO
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  LVPilot:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Resources/Assets.xcassets
+      - path: Resources/PrivacyInfo.xcprivacy
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: moe.tarsin.localviewer.cmppilot
+        PRODUCT_NAME: LVPilot
+        INFOPLIST_FILE: Config/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        FRAMEWORK_SEARCH_PATHS:
+          - "$(inherited)"
+          - "$(SRCROOT)/../shared/build/bin/iosArm64/releaseFramework"
+        OTHER_LDFLAGS:
+          - "$(inherited)"
+          - -ObjC
+          - -lc++
+          - -framework Metal
+          - -framework MetalKit
+          - -framework CoreText
+          - -framework CoreGraphics
+          - -framework QuartzCore
+    dependencies:
+      - framework: ../shared/build/bin/iosArm64/releaseFramework/LVShared.framework
+        embed: false
+        link: true
+schemes:
+  LVPilot:
+    build:
+      targets:
+        LVPilot: all
+    run:
+      config: Release
+    archive:
+      config: Release

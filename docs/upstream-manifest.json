@@ -1,0 +1,154 @@
+[
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/theme/ColorPalettes.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/theme/ColorPalettes.kt",
+    "sha256": "97c3b88efd7f2ebaa0e695288051a352d37bfed2545240a3fec096f3f0fd98cf",
+    "adaptation": "Package rename only"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/theme/SolarizedColors.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/theme/SolarizedColors.kt",
+    "sha256": "3259694c8e7b551cf7e6714ab6d14ff924b66e3f00fce33360348b5cf13d3737",
+    "adaptation": "Package rename only"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/theme/DarkSwitchTheme.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/theme/DarkSwitchTheme.kt",
+    "sha256": "013a55e237a1e78bdea9ba83e9b2f72829f655413a4ae4b3fe39c48e2df87c04",
+    "adaptation": "Package rename only"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/reader/ReaderTurnSpeed.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/reader/ReaderTurnSpeed.kt",
+    "sha256": "ed60fb05142f797c6875aca9b3beca1700c75a881dcff98cd1094d3de1d0a3a7",
+    "adaptation": "Package rename only"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "LICENSE",
+    "destination": "LICENSE",
+    "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+    "adaptation": "Unmodified GPL-3.0 text"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-ios-custom",
+    "commit": "865b11ee1fd88b54f2adb99bb5b3ad5e1cbbe84f",
+    "source": "Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "destination": "iosApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "sha256": "c8f4441f03ed102c3a3e3f545def542c510b36cc18c8e0550d684338d10b97e4",
+    "adaptation": "Unmodified RGB app icon"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/theme/Theme.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "e57b7a2416e1f72cd0c0f44c2e254640fccf525247e5806f263d49b921183e63",
+    "adaptation": "Shared-only adaptation; no business engines copied"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/theme/ThemeSelectorDialog.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "3d6bf73b28ca639641f2e4dfc0e78f3c1995aa67bb276c951e203b106487f902",
+    "adaptation": "Shared-only adaptation; no business engines copied"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/MainActivity.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "8f6662e7011fce34bd3276aae9411eacf1db6aa90c802d3eb20d4b64018998d7",
+    "adaptation": "Shared-only adaptation; no business engines copied"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/reader/ReaderAutoTurnHost.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "2c767532c25de68c1bdf0b38ffdf01db9effe18c22a44860fd1894c1a0a46cd0",
+    "adaptation": "Shared-only adaptation; no business engines copied"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/Settings.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "71f804987e2ebe9c9678206f452ab8f1459368c16bbfb6d13942ccd96c74a66d",
+    "adaptation": "Shared-only adaptation; no business engines copied"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/screen/LibraryScreen.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "f04f1517195332888a9c422eee362567b651f12dddf8516d4ad73f558c2a552a",
+    "adaptation": "Shared-only adaptation; no business engines copied"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/screen/BrowseScreen.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "f7b0ec491d0fd869d6e8a5bab94aa80cb5b94c50c20cede11300f3634d072543",
+    "adaptation": "Shared-only adaptation; no business engines copied"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/screen/HistoryScreen.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "c9b21b0f82cfaed45e48d3319340e2fab63d9ce537c13380f739dd15a6ab485f",
+    "adaptation": "Shared-only adaptation; no business engines copied"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/kotlin/com/hippo/ehviewer/ui/settings/SettingsScreen.kt",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "990e7cd539835d9b255b18bad03e01b498460cc8807183b5fed12c81e0160a91",
+    "adaptation": "Shared-only adaptation; no business engines copied"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/main/res/values/arrays.xml",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "b3f47b93eda81cda300865f76c9b5094cde7af3243663d924fb8bc65b389dbca",
+    "adaptation": "Whitelist visible labels and six theme arrays only"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "core/i18n/src/commonMain/moko-resources/zh-rCN/strings.xml",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "f93eb80d20e1c6c35c4c0e65770e499fbe031bb1cdf08f51d7719bd48ba67edd",
+    "adaptation": "Whitelist visible labels and six theme arrays only"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "core/i18n/src/commonMain/moko-resources/base/strings.xml",
+    "destination": "shared/src/commonMain/kotlin/lv/",
+    "sha256": "097f4341c141839b63e491e71bba712759bee78bae27630e490b699e762bb28b",
+    "adaptation": "Whitelist visible labels and six theme arrays only"
+  },
+  {
+    "repository": "E:\\GPT\\LocalViewer-public-1.14.17.1",
+    "commit": "c4c5921d4e6514b76c8179ec5699b7e5e587d2de",
+    "source": "app/src/test/kotlin/com/hippo/ehviewer/ui/reader/ReaderTurnSpeedTest.kt",
+    "destination": "shared/src/commonTest/kotlin/lv/ReaderTurnSpeedTest.kt",
+    "sha256": "7c3b52e3af60f9c05b2114e55ac2f2f737399344cfd29515a3c05eec381c0b9c",
+    "adaptation": "Original 10 tests moved to lv package and kotlin.test imports"
+  }
+]

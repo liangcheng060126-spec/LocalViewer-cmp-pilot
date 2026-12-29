@@ -1,0 +1,196 @@
+LocalViewer CMP Stage 0 - Windows verification
+Recorded: 2026-12-29T19:24:02.206259+08:00
+Repository: E:/GPT/LocalViewer-cmp-pilot; branch pilot/stage0
+Kotlin/compiler 2.4.20; CMP 1.11.0; JB M3 1.9.0; AGP 9.3.1;
+Gradle 9.5.0; JVM toolchain 21 / bytecode 17; Android 36 / min 31; iOS 16.0.
+
+JAVA / GRADLE
+Initial :shared:tasks --all: BUILD SUCCESSFUL in 2m 9s, launcher JDK 25.0.4.
+Foojay 1.0.0 automatically provisioned Eclipse Adoptium JDK 21.0.13.1.
+All final commands use the downloaded JDK 21, matching Codemagic java:21.
+
+------------------------------------------------------------
+Gradle 9.5.0
+------------------------------------------------------------
+
+Build time:    2026-04-28 12:05:30 UTC
+Revision:      3fe117d68f3907790f3809f121aa36303a9151f8
+
+Kotlin:        2.3.20
+Groovy:        4.0.29
+Ant:           Apache Ant(TM) version 1.10.15 compiled on August 25 2024
+Launcher JVM:  21.0.13.1 (Eclipse Adoptium 21.0.13.1+2-LTS)
+Daemon JVM:    C:\Users\33034\.gradle\jdks\eclipse_adoptium-21-amd64-windows.2 (no Daemon JVM specified, using current Java home)
+OS:            Windows 11 10.0 amd64
+
+
+FINAL COMMANDS
+JAVA_HOME=C:/Users/33034/.gradle/jdks/eclipse_adoptium-21-amd64-windows.2
+./gradlew.bat :shared:compileCommonMainKotlinMetadata :shared:testAndroidHostTest :androidPreview:assembleDebug -PcapabilityProfile=ios --console=plain
+BUILD SUCCESSFUL in 7s (incremental), 54 actionable tasks.
+./gradlew.bat :androidPreview:assembleDebug -PcapabilityProfile=android --console=plain
+BUILD SUCCESSFUL in 2s (incremental), 48 actionable tasks.
+Full outputs: stage0-build-android-ios-final.txt and stage0-build-android-default-final.txt.
+These are incremental Windows timings, not cold/warm Native link timing or a 15-minute claim.
+
+HOST UNIT TEST XML RESULTS
+[
+  {
+    "name": "lv.PaletteContractTest",
+    "tests": "80",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.14",
+    "timestamp": "2026-12-29T11:21:22.571Z"
+  },
+  {
+    "name": "lv.ReaderFrameClockTest",
+    "tests": "8",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.013",
+    "timestamp": "2026-12-29T11:21:22.713Z"
+  },
+  {
+    "name": "lv.ReaderTurnSpeedTest",
+    "tests": "10",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.004",
+    "timestamp": "2026-12-29T11:21:22.728Z"
+  },
+  {
+    "name": "lv.TabStateTest",
+    "tests": "17",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.008",
+    "timestamp": "2026-12-29T11:21:22.734Z"
+  }
+]
+TOTAL: 115 tests, 0 failures, 0 errors, 0 skipped.
+Includes all 69 five-stop fixtures, role/mapping/AMOLED/default/menu tests,
+17 tab/default tests, original 10 reader tests, 8 frame/format/wording tests.
+
+REAL APK ARTIFACTS
+[
+  {
+    "profile": "ios",
+    "path": "E:\\GPT\\LocalViewer-cmp-pilot\\build\\windows-artifacts\\LocalViewer-cmp-stage0-profile-ios.apk",
+    "bytes": 29706863,
+    "sha256": "9e14185284c9ba2484a9757a9a08d0664cae78436d9d7cbd4c3f7fc4c7ffc4b8"
+  },
+  {
+    "profile": "android",
+    "path": "E:\\GPT\\LocalViewer-cmp-pilot\\build\\windows-artifacts\\LocalViewer-cmp-stage0-profile-android.apk",
+    "bytes": 29706863,
+    "sha256": "aa7a74072a32a7a8d0115376ae82b0b5119c35065c3be630dfb42196e9355f8a"
+  }
+]
+ios BuildConfig.CAPABILITY_PROFILE was checked as "ios" before copying.
+Final default output is Android profile: androidPreview/build/outputs/apk/debug/androidPreview-debug.apk
+Both APKs are independent debug previews. Neither was installed or launched.
+
+DEPENDENCY RESOLUTION
+./gradlew.bat :shared:dependencies --configuration iosArm64CompileKlibraries :androidPreview:dependencies --configuration debugRuntimeClasspath
+BUILD SUCCESSFUL in 1s, 2 tasks, no FAILED coordinates.
+Full graphs: stage0-resolved-dependencies.txt.
+JB M3 1.9.0 resolves Android M3 1.4.0. The original app uses a newer Android M3.
+CommonMain metadata compilation also passed; no Apple binary was compiled.
+
+STATIC CONTRACT
+python scripts/verify-contract.py
+INFO: Swift frontend not on this host PATH; run the documented WSL Swift 5 parse separately.
+PASS: 368 source contract checks, 69 palettes / original defaults / RGB PNG CRC / locked toolchain / native structure / provenance / shell syntax
+
+python -S scripts/verify-contract.py
+INFO: Swift frontend not on this host PATH; run the documented WSL Swift 5 parse separately.
+PASS: 368 source contract checks, 69 palettes / original defaults / RGB PNG CRC / locked toolchain / native structure / provenance / shell syntax
+
+SHELL / SWIFT 5 SYNTAX
+{
+  "swift_version": {
+    "command": [
+      "wsl",
+      "--exec",
+      "env",
+      "LD_LIBRARY_PATH=/home/mzgg/localviewer-swift-tools/deps/usr/lib/x86_64-linux-gnu",
+      "/home/mzgg/localviewer-swift-tools/swift-6.1.2-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "Swift version 6.1.2 (swift-6.1.2-RELEASE)\nTarget: x86_64-unknown-linux-gnu\n",
+    "stderr": "wsl: \u68c0\u6d4b\u5230 localhost \u4ee3\u7406\u914d\u7f6e\uff0c\u4f46\u672a\u955c\u50cf\u5230 WSL\u3002NAT \u6a21\u5f0f\u4e0b\u7684 WSL \u4e0d\u652f\u6301 localhost \u4ee3\u7406\u3002\r\n"
+  },
+  "swift_parse": {
+    "command": [
+      "wsl",
+      "--exec",
+      "env",
+      "LD_LIBRARY_PATH=/home/mzgg/localviewer-swift-tools/deps/usr/lib/x86_64-linux-gnu",
+      "/home/mzgg/localviewer-swift-tools/swift-6.1.2-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "-frontend",
+      "-parse",
+      "-swift-version",
+      "5",
+      "-warnings-as-errors",
+      "/mnt/e/GPT/LocalViewer-cmp-pilot/iosApp/App/AppDelegate.swift",
+      "/mnt/e/GPT/LocalViewer-cmp-pilot/iosApp/App/HostServices.swift",
+      "/mnt/e/GPT/LocalViewer-cmp-pilot/iosApp/App/SceneDelegate.swift"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "wsl: \u68c0\u6d4b\u5230 localhost \u4ee3\u7406\u914d\u7f6e\uff0c\u4f46\u672a\u955c\u50cf\u5230 WSL\u3002NAT \u6a21\u5f0f\u4e0b\u7684 WSL \u4e0d\u652f\u6301 localhost \u4ee3\u7406\u3002\r\n"
+  },
+  "install_bash": {
+    "command": [
+      "C:/Program Files/Git/bin/bash.exe",
+      "-n",
+      "scripts/install-xcodegen.sh"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "build_bash": {
+    "command": [
+      "C:/Program Files/Git/bin/bash.exe",
+      "-n",
+      "scripts/build-unsigned-ipa.sh"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}
+Swift stdout was empty with exit 0: zero Swift diagnostics.
+WSL itself prints its existing localhost/NAT proxy warning before the compiler;
+that environment warning is separate from Swift diagnostics.
+The frontend parse does not type-check against an Apple SDK or LVShared header.
+
+EXPECTED KOTLIN COMPATIBILITY WARNINGS
+M3 1.9.0 internal MotionScheme access is confined to EhTheme.kt.
+INVISIBLE_REFERENCE is not a stable public API and remains a first Native-link gate.
+CMP 1.11.0 BackHandler is deprecated in favor of NavigationEventHandler.
+
+FIRST FAILURES AND FIXES
+M3 internal motion API: added an isolated adapter while preserving exact artifact pins.
+ColorScheme tests: replaced reference equality with full role output comparison.
+Shared back handler: added its required ExperimentalComposeUiApi opt-in.
+Extra metadata compilation found original JVM Locale/String.format: replaced by
+portable speed formatting, added a regression test, tightened JVM-reference gate.
+All final host tests and common metadata compilation now pass.
+
+ISOLATION / NOT EXECUTED
+No remote created, no push, no ADB commands. Upstream checkouts remained read-only.
+No Native Release framework link, Xcode build or IPA verification executed on Windows.
+No iPhone/simulator execution, signing, gesture ruler calibration, screenshots,
+pixel equivalence or Native cold/warm timing is claimed.
+First cloud focus: generated ObjC selectors and Swift protocol type checking,
+internal motion API link, system framework dependencies, real arm64 / IOS / minos 16.0,
+icon/privacy/ZIP permissions, unsigned payload audit and per-stage timing JSON.
+See stage0-acceptance.md for remaining cloud/device checks.

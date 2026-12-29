@@ -1,0 +1,53 @@
+{
+  "url": "https://repo.maven.apache.org/maven2/org/jetbrains/compose/material/material-icons-extended/1.7.3/material-icons-extended-1.7.3-sources.jar",
+  "sha256": "4e23237644f7da35c391cc4c0263b95248605f499ab46f6d2c92d4fe48793d5a",
+  "files": [
+    {
+      "source": "commonMain/androidx/compose/material/icons/automirrored/filled/LibraryBooks.kt",
+      "destination": "shared/src/commonMain/kotlin/androidx/compose/material/icons/automirrored/filled/LibraryBooks.kt",
+      "sha256": "97b920ec0d729d5fee43d94363250b57d1fb1f17101a21fdac0ebe38312478d6"
+    },
+    {
+      "source": "commonMain/androidx/compose/material/icons/automirrored/outlined/LibraryBooks.kt",
+      "destination": "shared/src/commonMain/kotlin/androidx/compose/material/icons/automirrored/outlined/LibraryBooks.kt",
+      "sha256": "8ca132c24355d243255aa82af5d76e2476bc873c34b39b754cd070a2ec780761"
+    },
+    {
+      "source": "commonMain/androidx/compose/material/icons/filled/Explore.kt",
+      "destination": "shared/src/commonMain/kotlin/androidx/compose/material/icons/filled/Explore.kt",
+      "sha256": "5cab619bfa2583c16fc56248fcfa926e58afe8e237805c33084b043dd9012b38"
+    },
+    {
+      "source": "commonMain/androidx/compose/material/icons/filled/History.kt",
+      "destination": "shared/src/commonMain/kotlin/androidx/compose/material/icons/filled/History.kt",
+      "sha256": "bbc8b18190f2eea8dffaf2531784e4c8462b9fada87bde80abd80d97f351205f"
+    },
+    {
+      "source": "commonMain/androidx/compose/material/icons/outlined/Explore.kt",
+      "destination": "shared/src/commonMain/kotlin/androidx/compose/material/icons/outlined/Explore.kt",
+      "sha256": "5e1b0ed66b12e450dbbceaa5ebd778e7659bd77ba695aeb170798573251ebc16"
+    },
+    {
+      "source": "commonMain/androidx/compose/material/icons/outlined/History.kt",
+      "destination": "shared/src/commonMain/kotlin/androidx/compose/material/icons/outlined/History.kt",
+      "sha256": "699c3fb73dae9d17f40b91a2595b60b5a4224f1d542e6d2a3e7597b6336edc2a"
+    },
+    {
+      "source": "commonMain/androidx/compose/material/icons/Icons.kt",
+      "destination": "shared/src/commonMain/kotlin/androidx/compose/material/icons/Icons.kt",
+      "sha256": "14b1a6e6d508fc2c50c0ca241d0fe25a559f5143a3364760e48c0ef8a068a2e5"
+    },
+    {
+      "source": "commonMain/androidx/compose/material/icons/filled/Settings.kt",
+      "destination": "shared/src/commonMain/kotlin/androidx/compose/material/icons/filled/Settings.kt",
+      "sha256": "f082244e6ae60bda206c9bbc6eb4e371641c4b35a118126acf58db5f1e0d6f30"
+    },
+    {
+      "source": "commonMain/androidx/compose/material/icons/outlined/Settings.kt",
+      "destination": "shared/src/commonMain/kotlin/androidx/compose/material/icons/outlined/Settings.kt",
+      "sha256": "157119ab78016e8c57f6ccd0135e2c079a5926c96519889316a52da50159b122"
+    }
+  ],
+  "coreUrl": "https://repo.maven.apache.org/maven2/org/jetbrains/compose/material/material-icons-core/1.7.3/material-icons-core-1.7.3-sources.jar",
+  "coreSha256": "b3f1be7fda4d13a6d938bb918275ddc143e9d6a2007727f284778480526f5f16"
+}

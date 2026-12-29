@@ -1,0 +1,35 @@
+workflows:
+  pilot-device:
+    name: LocalViewer CMP Stage 0 arm64 unsigned
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: "26.4"
+      java: 21
+    cache:
+      cache_paths:
+        - ~/.gradle/wrapper/dists
+        - ~/.gradle/caches/modules-2
+        - ~/.gradle/caches/build-cache-1
+        - ~/.konan
+    triggering:
+      events: [push]
+      branch_patterns:
+        - pattern: pilot/stage0
+          include: true
+          source: true
+        - pattern: main
+          include: true
+          source: true
+      cancel_previous_builds: true
+    scripts:
+      - name: Verify and build device IPA
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          bash scripts/build-unsigned-ipa.sh
+    artifacts:
+      - build/ios-artifacts/LVPilot-0.1.0-1-ios-arm64-unsigned.ipa
+      - build/ios-artifacts/SHA256SUMS.txt
+      - build/ios-artifacts/timings.json
+      - build/logs/*.log
